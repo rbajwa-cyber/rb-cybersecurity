@@ -9,7 +9,7 @@ Ravleen | [LinkedIn](https://www.linkedin.com/in/ravleen-bajwa-928a35443/) | [Em
 ## Modules
 | # | Folder | Module | Type |
 |---|--------|--------|------|
-| 1 | [Object Oriented Programming](Object-Oriented-Programming/) | Object Oriented Programming | Core |
+| 1 | [Object Oriented Programming](object-oriented-programming) | Object Oriented Programming | Core |
 | 2 | [Privacy and Law](Privacy-and-Law) | Privacy and Law | Core |
 
 ## Folder Structure
